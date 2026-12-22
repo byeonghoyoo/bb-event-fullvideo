@@ -1,0 +1,11 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>뷰티블라썸 이벤트 영상</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>*{box-sizing:border-box;margin:0}body{min-height:100dvh;background:#17131a;color:#f6f1f4;font-family:"Pretendard Variable",Pretendard,sans-serif;display:flex;flex-direction:column;align-items:center;gap:18px;padding:22px 16px 28px}
+h1{font-size:20px;font-weight:700;letter-spacing:-.02em}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+button{font:600 16px/1 inherit;font-family:inherit;color:#e9dfe5;background:#2a232e;border:1px solid #463b4b;border-radius:10px;min-height:46px;padding:0 18px;cursor:pointer}button:hover{background:#362d3b}button[aria-selected=true]{background:#ff5b9d;border-color:#ff5b9d;color:#1d0a13}button:focus-visible,a:focus-visible{outline:3px solid #ffd0e2;outline-offset:2px}
+video{height:min(calc(100dvh - 210px),900px);max-width:100%;aspect-ratio:9/16;background:#000;border-radius:14px;display:block}
+a{color:#ffb3d1;font-size:15px;font-weight:600;text-underline-offset:4px;padding:8px}</style></head><body>
+<h1>뷰티블라썸 이벤트 영상</h1><nav role="tablist" aria-label="언어"></nav><video id="v" controls playsinline preload="metadata"></video><a id="d" download>영상 내려받기</a>
+<script>const L=[['en','영어'],['tw','대만'],['jp','일본'],['th','태국'],['hk','홍콩']],n=document.querySelector('nav'),v=document.getElementById('v'),d=document.getElementById('d');
+function go(k,p){[...n.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));v.poster='v/'+k+'.jpg';v.src='v/'+k+'.mp4';d.href='v/'+k+'.mp4';d.download='뷰티블라썸_이벤트영상_'+k.toUpperCase()+'.mp4';history.replaceState(null,'','#'+k);if(p)v.play().catch(()=>{})}
+L.forEach(([k,t])=>{const b=document.createElement('button');b.textContent=t;b.dataset.k=k;b.setAttribute('role','tab');b.onclick=()=>go(k,1);n.append(b)});const h=location.hash.slice(1);go(L.some(x=>x[0]===h)?h:'en')</script></body></html>
